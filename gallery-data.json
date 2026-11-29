@@ -71,6 +71,14 @@
         "medium": "Mixed Media",
         "notes": "",
         "year": "2026"
+      },
+      {
+        "id": "misc-003",
+        "name": "The Bat",
+        "imageUrl": "https://raw.githubusercontent.com/Cannon-Art/Files/main/Art_Examples/the_bat.jpeg",
+        "medium": "Pen & Pencil",
+        "notes": "I wanted to capture the unsettling glee of a creature emerging from the dark—turning a real bat into something almost theatrical and taunting as it bursts out of the cave mouth. Those scattered red \"HA\"s felt like echoes bouncing off damp stone, pushing the scene somewhere between natural history and dark humor.\nThe hardest part was texture and scale. Rendering thousands of tiny, overlapping rock facets, stalactites, and directional strokes across the wide golden wings tested my patience at every turn. I also worried the lettering would feel pasted on rather than part of the space; weaving it around the ears and wingtips while keeping the snarling face and bared teeth as the clear focal point took careful balancing. By the final strokes, the cave felt alive—and slightly amused by me.",
+        "year": "2026"
       }
     ]
   }
